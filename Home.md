@@ -1,4 +1,4 @@
 Welcome to the Plan2Go wiki!
 
 
-[localstack](localstack)
+[localstack](run on Localstack)
