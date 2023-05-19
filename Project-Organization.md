@@ -35,10 +35,13 @@ You can click on the following links to view each Kanban:
 * [Kanban for sprint 4](https://github.com/orgs/ASE-SpaghettiCode/projects/1/views/8)
 
 ## Timeline
-- burndown chart
-<img width=100% alt="image" src="https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/77f7bd07-a589-4d39-bed3-68bbf83a242f">
+### Burndown chart
 
-- Gantt chart
+In each sprint, we worked through the issues in the backlog gradually and made sure that they were completed on time, just like the burndown chart shows.
+
+<img width=100% alt="burndown chart" src="https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/50205428-8cb9-4383-a96b-83a06543d5df">
+
+### Gantt chart
 
 # Our versioning organization
 ## Git branching graph
