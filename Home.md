@@ -4,17 +4,17 @@
 Plan2Go is a microservices-based application designed to provide a comprehensive platform for planning and organizing various activities. It offers a user-friendly interface with multiple features that cater to the needs of individuals, teams, and organizations. By leveraging the power of microservices architecture, Plan2Go ensures scalability, flexibility, and easy maintenance.
 
 ## Repository
-[Docker Compose Repository](https://github.com/ASE-SpaghettiCode/Plan2Go): This repository contains the Docker Compose configuration file and related resources for deploying the Plan2Go application stack.
+- [Docker Compose Repository](https://github.com/ASE-SpaghettiCode/Plan2Go#readme): This repository contains the Docker Compose configuration file and related resources for deploying the Plan2Go application stack.
 
-[Client Repository](https://github.com/ASE-SpaghettiCode/Plan2Go-client): The client repository contains the frontend code for the Plan2Go application. It provides a rich and intuitive user interface that allows users to interact with the various services offered by Plan2Go.
+- [Client Repository](https://github.com/ASE-SpaghettiCode/Plan2Go-client#readme): The client repository contains the frontend code for the Plan2Go application. It provides a rich and intuitive user interface that allows users to interact with the various services offered by Plan2Go.
 
-[Server Repositories](https://github.com/orgs/ASE-SpaghettiCode/repositories):
+- [Server Repositories](https://github.com/orgs/ASE-SpaghettiCode/repositories):
 
-[User Service](https://github.com/ASE-SpaghettiCode/Plan2Go-user-server): The User Service repository contains the code for managing user-related functionalities, such as user registration, authentication, and profile management.
+    - [User Service](https://github.com/ASE-SpaghettiCode/Plan2Go-user-server#readme): The User Service repository contains the code for managing user-related functionalities, such as user registration, authentication, and profile management.
 
-[Travel Notes Service](https://github.com/ASE-SpaghettiCode/Plan2Go-travalNote-server): The Travel Notes Service repository hosts the code responsible for handling Travel Notes, including creating, updating, and deleting Travel Notes, as well as commenting, and giving likes.
+    - [Travel Notes Service](https://github.com/ASE-SpaghettiCode/Plan2Go-travalNote-server#readme): The Travel Notes Service repository hosts the code responsible for handling Travel Notes, including creating, updating, and deleting Travel Notes, as well as commenting, and giving likes.
 
-[Posts Service](https://github.com/ASE-SpaghettiCode/Plan2Go-post-server): The Posts Service repository contains the code for handling Posts, including creating, updating, and deleting Travel Notes, as well as commenting, and giving likes.
+    - [Posts Service](https://github.com/ASE-SpaghettiCode/Plan2Go-post-server#readme): The Posts Service repository contains the code for handling Posts, including creating, updating, and deleting Travel Notes, as well as commenting, and giving likes.
 
 ## General
 
