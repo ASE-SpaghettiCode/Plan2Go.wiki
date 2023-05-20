@@ -45,7 +45,18 @@ In each sprint, we worked through the issues in the backlog gradually and made s
 
 <img width=100% alt="burndown chart" src="https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/50205428-8cb9-4383-a96b-83a06543d5df">
 
-### Gantt chart
+### Gantt charts
+
+The following Gantt charts for each sprint visually represent our project schedules and processes:
+
+![sprint1_gantt](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/9b966a71-115c-480e-9fd5-92aa009323a2)
+
+![sprint2_gantt](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/4d50372f-a825-4cdd-a336-69b6a2f8b7d8)
+
+![sprint3_gantt](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/fd95652d-15bd-469b-b5d7-7fca01bf46f2)
+
+![sprint4_gantt](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/cc31966f-f25e-4ce3-85e9-1e57cef6acc4)
+
 
 # Our versioning organization
 ## Git branching graph
