@@ -25,13 +25,17 @@ Each issue in our project was tracked by a corresponding user story, which allow
 
 ## Kanban boards we used
 
-To track the progress of the issues, there was a Kanban view for each sprint.
+To track the progress of the issues, there was a Kanban view for each sprint. We continuously monitored the Kanban board to visualize the progress of our work items. We could quickly see which tasks were pending, in progress, or completed. This helped us track the overall status of our project and identify any bottlenecks or items that required attention.
 
 <img width=100% alt="image Kanban" src="https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/0dc36b2a-c503-4be7-97a6-e7448ae79ec8">
 You can click on the following links to view each Kanban:
+
 * [Kanban for sprint 1](https://github.com/orgs/ASE-SpaghettiCode/projects/1/views/4)
+
 * [Kanban for sprint 2](https://github.com/orgs/ASE-SpaghettiCode/projects/1/views/5)
+
 * [Kanban for sprint 3](https://github.com/orgs/ASE-SpaghettiCode/projects/1/views/7)
+
 * [Kanban for sprint 4](https://github.com/orgs/ASE-SpaghettiCode/projects/1/views/8)
 
 ## Timeline
@@ -46,3 +50,8 @@ In each sprint, we worked through the issues in the backlog gradually and made s
 # Our versioning organization
 ## Git branching graph
 ## Pull requests
+Our repositories also used pull requests to protect the main branch, ensuring that all code changes were thoroughly reviewed and tested before being merged. This helped us prevent bugs and maintain the stability of our main branch. Here we show one example:
+
+<img width=60% alt="image" src="https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/c1bdfa27-802f-4333-887e-1357d64c729c">
+
+
