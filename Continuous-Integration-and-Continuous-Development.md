@@ -60,3 +60,4 @@ Once the "Main", "Dev", "CICD" branches are pushed commits, two tasks will be ex
 - sonarqube: 
     - 1. checkout the current branch 
     - 2. test the project and upload test report
+    ![SonarCloud test result](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/08d18fc4-6306-44d7-b5d0-8c6fef6dcf8f)
