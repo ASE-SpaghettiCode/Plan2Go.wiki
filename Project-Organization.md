@@ -59,7 +59,39 @@ The following Gantt charts for each sprint visually represent our project schedu
 
 
 # Our versioning organization
+
 ## Git branching graph
+
+Here are some screenshots showing the git branch history for each of our repositories, and we've left some comments on the screenshots.
+
+* Git history for [client](https://github.com/ASE-SpaghettiCode/Plan2Go-client)
+
+![client1](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/dc18fbaa-3b00-4fa8-bbc0-4aa16d8a199e)
+![client2](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/ecf13232-a64b-42af-9c8d-a67aba4c2273)
+![client3](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/33eab85a-6903-4f84-bdc2-7e96e7577265)
+![client4](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/5b2e48b4-9bb8-41c8-9a35-d3650f161f0e)
+![client5](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/7625e384-540c-4031-bf0f-7bf9be0110ea)
+![client6](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/5d1859b8-1fbf-4582-aee8-09539888bc60)
+![client7](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/245da5ab-6426-44fd-acea-28b58d258e89)
+
+* Git history for [user-server](https://github.com/ASE-SpaghettiCode/Plan2Go-user-server)
+
+![user-server1](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/cef82a24-bc56-46cb-8385-7fe60ea7b890)
+![user-server2](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/d267e844-c52c-40db-af3c-d77963fa1858)
+
+* Git history for [travelNote-server](https://github.com/ASE-SpaghettiCode/Plan2Go-travalNote-server)
+
+![travelNote-server1](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/915bb52a-0154-4cd9-80c5-4ad0788c05a0)
+![travelNote-server2](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/b654c427-8170-4682-bcff-e4707985bc37)
+![travelNote-server3](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/1f313cdf-c7da-4995-8ade-ba0478100a41)
+![travelNote-server4](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/f22ca8ea-8c21-4d0e-bb45-0a91505329e1)
+
+* Git history for [post-server](https://github.com/ASE-SpaghettiCode/Plan2Go-post-server)
+
+![post-server1](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/f69f21b3-d6a8-4d36-bb81-df2bb0b534df)
+![post-server2](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/ea09db32-8e39-4cf9-9ba8-fd214ee243a3)
+
+
 ## Pull requests
 Our repositories also used pull requests to protect the main branch, ensuring that all code changes were thoroughly reviewed and tested before being merged. This helped us prevent bugs and maintain the stability of our main branch. Here we show one example:
 
