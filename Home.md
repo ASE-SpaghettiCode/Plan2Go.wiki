@@ -9,7 +9,7 @@ Plan2Go is a microservices-based application designed to provide a comprehensive
 - [Project Organization](Project-Organization)
 - [Restful API Specification](Restful-API-Specification)
 - [Testing](Testing)
-- [Continuous Integration and Continuous Development](Continuous-Integration-and-Continuous-Development)
+- [Continuous Integration and Continuous Development(CI/CD)](Continuous-Integration-and-Continuous-Development)
 
 ## Quick Demo
 
