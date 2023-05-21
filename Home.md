@@ -33,7 +33,7 @@ https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/872525ab-d718-417f-
 ## Deploying with LocalStack
 - [Localstack](Localstack)
 
-## Other
+## Others
 - [WebSocket Connection](WebSocket-Connection)
 
 ## License
