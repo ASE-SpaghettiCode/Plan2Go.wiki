@@ -5,8 +5,7 @@ Plan2Go is a microservices-based application designed to provide a comprehensive
 
 ## Quick Demo
 
-[Small Plan2Go Video](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/789f55fc-696c-4829-9941-6013a7b906a7)
-
+https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/872525ab-d718-417f-b583-8e2483b61706
 
 
 
