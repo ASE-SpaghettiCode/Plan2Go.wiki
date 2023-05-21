@@ -67,7 +67,7 @@ Here are some screenshots showing the git branch history for each of our reposit
 * Git history for [client](https://github.com/ASE-SpaghettiCode/Plan2Go-client)
 
 ![client1](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/dc18fbaa-3b00-4fa8-bbc0-4aa16d8a199e)
-![client2](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/ecf13232-a64b-42af-9c8d-a67aba4c2273)
+![client2](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/53e61ad1-1940-4bc2-a4cb-b273488788ae)
 ![client3](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/33eab85a-6903-4f84-bdc2-7e96e7577265)
 ![client4](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/5b2e48b4-9bb8-41c8-9a35-d3650f161f0e)
 ![client5](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/7625e384-540c-4031-bf0f-7bf9be0110ea)
@@ -76,7 +76,7 @@ Here are some screenshots showing the git branch history for each of our reposit
 
 * Git history for [user-server](https://github.com/ASE-SpaghettiCode/Plan2Go-user-server)
 
-![user-server1](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/cef82a24-bc56-46cb-8385-7fe60ea7b890)
+![user-server1](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/8cf60d1d-6385-442f-b45b-e4e38bba7045)
 ![user-server2](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/39642137/d267e844-c52c-40db-af3c-d77963fa1858)
 
 * Git history for [travelNote-server](https://github.com/ASE-SpaghettiCode/Plan2Go-travalNote-server)
