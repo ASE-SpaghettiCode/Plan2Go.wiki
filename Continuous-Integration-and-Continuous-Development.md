@@ -50,5 +50,10 @@ jobs:
         run: ./gradlew test jacocoTestReport sonarqube --info
 ```
 Once the "Main", "Dev", "CICD" branches are pushed commits, two tasks will be executed:
-- docker: 1.checkout the current branch 2.login to Dockerhub with predefined Credentials 3.build and push the docker image to dockerhub
-- sonarqube: 1.checkout the current branch 2.test the project and upload test report
+- docker: 
+    1.checkout the current branch 
+    2.login to Dockerhub with predefined Credentials 
+    3.build and push the docker image to dockerhub
+- sonarqube: 
+    1.checkout the current branch 
+    2.test the project and upload test report
