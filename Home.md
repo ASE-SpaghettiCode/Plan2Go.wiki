@@ -3,10 +3,16 @@
 
 Plan2Go is a microservices-based application designed to provide a comprehensive platform for planning and organizing various activities. It offers a user-friendly interface with multiple features that cater to the needs of individuals, teams, and organizations. By leveraging the power of microservices architecture, Plan2Go ensures scalability, flexibility, and easy maintenance.
 
+## General
+
+- [Application Architecture](Application Architecture)
+- [Project Organization](Project-Organization)
+- [Restful API Specification](Restful API Specification)
+- [Testing and continuous integration](Testing-and-continuous-integration)
+
 ## Quick Demo
 
 https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/872525ab-d718-417f-b583-8e2483b61706
-
 
 
 ## Repository
@@ -22,10 +28,6 @@ https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/872525ab-d718-417f-
 
     - [Posts Service](https://github.com/ASE-SpaghettiCode/Plan2Go-post-server#readme): The Posts Service repository contains the code for handling Posts, including creating, updating, and deleting Travel Notes, as well as commenting, and giving likes.
 
-## General
-
-- [Project Organization](Project-Organization)
-- [Testing and continuous integration](Testing-and-continuous-integration)
 
 ## Deploying with LocalStack
 - [Localstack](Localstack)
