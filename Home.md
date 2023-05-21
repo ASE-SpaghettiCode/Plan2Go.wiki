@@ -33,6 +33,9 @@ https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/872525ab-d718-417f-
 ## Deploying with LocalStack
 - [Localstack](Localstack)
 
+## Other
+- [WebSocket Connection](WebSocket-Connection)
+
 ## License
 The Plan2Go microservices app is licensed under the [MIT License](https://opensource.org/licenses/MIT). Please review the license terms before using or contributing to the project.
 
