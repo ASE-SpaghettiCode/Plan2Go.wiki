@@ -4,10 +4,10 @@ WebSocket is a communication protocol that provides full-duplex communication ch
 
 With WebSocket, user A can receive instant updates whenever they are followed by user B or when their notes/posts receive comments or likes. The WebSocket connection ensures the timely delivery of notifications, enhancing the overall user experience and keeping users informed in real-time.
 
-[Cindy's Screen](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/f7251c8a-9017-445d-9860-eaa3b97ff34a)
+
+https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/e40bbdf0-fc09-4193-b834-371e450e4f54
 
 
-[Bob's Screen](https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/a7a34168-43cd-4950-8bdf-48530cadd941)
-
+https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/b6327201-35c7-4dce-9cb2-07d0e6f19f81
 
 
