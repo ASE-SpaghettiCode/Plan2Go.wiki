@@ -3,6 +3,9 @@
 
 Plan2Go is a microservices-based application designed to provide a comprehensive platform for planning and organizing various activities. It offers a user-friendly interface with multiple features that cater to the needs of individuals, teams, and organizations. By leveraging the power of microservices architecture, Plan2Go ensures scalability, flexibility, and easy maintenance.
 
+## Quick Demo
+
+
 ## Repository
 - [Docker Compose Repository](https://github.com/ASE-SpaghettiCode/Plan2Go#readme): This repository contains the Docker Compose configuration file and related resources for deploying the Plan2Go application stack.
 
