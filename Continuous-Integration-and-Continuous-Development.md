@@ -1,4 +1,4 @@
-'''bash
+```bash
 name: build
 on:
   push:
@@ -45,4 +45,4 @@ jobs:
         run: chmod +x ./gradlew
       - name: test the project and upload test report -> sonarqube
         run: ./gradlew test jacocoTestReport sonarqube --info
-'''
+```
