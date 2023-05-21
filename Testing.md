@@ -1,4 +1,3 @@
-# Testing
 In the Plan2Go project, we took a combination of unit and integration tests, mainly on the Service folders in each repository, resulting in a final line coverage rate of over 85%. The interface was also tested for the Controller folders in each repository, resulting in a line coverage of over 95%.
 ## Test method
 ### Unit test
@@ -46,5 +45,3 @@ User userForTest = new User("test","123456","");
 userForTest.setUserId("1");
 repository.save(userForTest);
 ```
-
-# Continuous integration
