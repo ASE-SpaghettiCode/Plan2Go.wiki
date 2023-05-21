@@ -1,13 +1,11 @@
 '''bash
 name: build
-
 on:
   push:
     branches:
       - "CICD"
       - "main"
       - "dev"
-      
 jobs:
   docker:
     runs-on: ubuntu-latest
@@ -33,24 +31,18 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/post_server:latest
-
   sonarqube:
     runs-on: ubuntu-latest
-
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-
     steps:
       - name: Checkout
         uses: actions/checkout@v3
         with:
           ref: ${{ github.ref }}
-
       - name: Change wrapper permissions
         run: chmod +x ./gradlew
-
       - name: test the project and upload test report -> sonarqube
         run: ./gradlew test jacocoTestReport sonarqube --info
-
 '''
