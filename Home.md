@@ -5,6 +5,9 @@ Plan2Go is a microservices-based application designed to provide a comprehensive
 
 ## Quick Demo
 
+https://github.com/ASE-SpaghettiCode/Plan2Go/assets/49683560/dbd3b79f-ecb5-4894-98e3-986094b218f9
+
+
 
 ## Repository
 - [Docker Compose Repository](https://github.com/ASE-SpaghettiCode/Plan2Go#readme): This repository contains the Docker Compose configuration file and related resources for deploying the Plan2Go application stack.
